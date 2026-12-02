@@ -1,18 +1,12 @@
-# Live Signal Tracker
+# Live Tracker – Expanded Coverage
 
-A Grok automation named **osiris-kalshi-signals-tracker** is now running.
+The hourly automation **osiris-kalshi-signals-tracker** now covers:
 
-- Cadence: every hour
-- Timezone: America/New_York
-- Notification: default (app + email)
+1. **Earthquakes** – M ≥ 5.0 + KXBIGGESTQUAKE ladder
+2. **Daily high temperatures** – NYC, Chicago, Miami
+3. **Daily rain markets** – major cities (NYC, LA, Miami, Chicago, etc.)
+4. **Hurricanes / named storms** – category ladders, landfalls, season counts
 
-It checks:
-1. OSIRIS earthquakes (M ≥ 5.0) + open Kalshi `KXBIGGESTQUAKE` ladder
-2. Key Kalshi weather series (NYC, Chicago, Miami daily highs)
-3. Brief fires / stats context
-
-If an actionable signal is found it starts the reply with `ALERT:` so it stands out. Otherwise it reports “No new signals this check.”
+It continues to run every hour (America/New_York) and pings on real ALERT: signals only.
 
 Task ID: `10c47e3c-7bf1-4c40-992d-78863aea4208`
-
-You can pause/resume or view results from the Automations settings.
